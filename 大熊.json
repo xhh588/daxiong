@@ -441,15 +441,6 @@
    "filterable": 1
   },
   {
-   "key": "dx_app_bfzyapi_com",
-   "name": "🐻暴风┃直连",
-   "type": 1,
-   "api": "https://app.bfzyapi.com/api.php/provide/vod/",
-   "searchable": 0,
-   "quickSearch": 0,
-   "filterable": 1
-  },
-  {
    "key": "dx_api_juliang_live",
    "name": "🐻巨量┃直连",
    "type": 1,
@@ -472,15 +463,6 @@
    "name": "🐻OK┃直连",
    "type": 1,
    "api": "https://api.okzyw.net/api.php/provide/vod/",
-   "searchable": 0,
-   "quickSearch": 0,
-   "filterable": 1
-  },
-  {
-   "key": "dx_cj_rycjapi_com",
-   "name": "🐻如意┃直连",
-   "type": 1,
-   "api": "https://cj.rycjapi.com/api.php/provide/vod/",
    "searchable": 0,
    "quickSearch": 0,
    "filterable": 1
@@ -828,15 +810,6 @@
    "name": "🐻可可┃直连",
    "type": 1,
    "api": "https://kekezy1.com/api.php/provide/vod/?ac=list",
-   "searchable": 0,
-   "quickSearch": 0,
-   "filterable": 1
-  },
-  {
-   "key": "dx_feifan1",
-   "name": "🐻非凡1┃直连",
-   "type": 1,
-   "api": "http://ffzy1.tv/api.php/provide/vod/",
    "searchable": 0,
    "quickSearch": 0,
    "filterable": 1

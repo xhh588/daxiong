@@ -58,8 +58,8 @@
    "name": "🐻丫丫┃4K直连",
    "type": 1,
    "api": "https://cj.yayazy.net/api.php/provide/vod/from/yym3u8/",
-   "searchable": 1,
-   "quickSearch": 1,
+   "searchable": 0,
+   "quickSearch": 0,
    "filterable": 1
   },
   {
@@ -94,8 +94,8 @@
    "name": "🐻牛牛┃4K直连",
    "type": 1,
    "api": "https://api.niuniuzy.me/api.php/provide/vod/from/nnm3u8/",
-   "searchable": 1,
-   "quickSearch": 1,
+   "searchable": 0,
+   "quickSearch": 0,
    "filterable": 1
   },
   {
@@ -400,8 +400,8 @@
    "name": "🐻虎牙┃4K直连",
    "type": 1,
    "api": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8/",
-   "searchable": 0,
-   "quickSearch": 0,
+   "searchable": 1,
+   "quickSearch": 1,
    "filterable": 1
   },
   {
@@ -445,8 +445,8 @@
    "name": "🐻巨量┃直连",
    "type": 1,
    "api": "https://api.juliang.live/api/provide/vod/",
-   "searchable": 0,
-   "quickSearch": 0,
+   "searchable": 1,
+   "quickSearch": 1,
    "filterable": 1
   },
   {
@@ -553,9 +553,9 @@
    "name": "🐻虎牙┃直播🐯‍",
    "type": 3,
    "api": "csp_LiveAiHuYaGuard",
-   "searchable": 0,
+   "searchable": 1,
    "changeable": 1,
-   "quickSearch": 0
+   "quickSearch": 1
   },
   {
    "key": "LiveAiDouYu",

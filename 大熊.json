@@ -813,6 +813,60 @@
    "searchable": 0,
    "changeable": 1,
    "quickSearch": 0
+  },
+  {
+   "key": "dx_xiaohu",
+   "name": "🐻小胡┃直连",
+   "type": 1,
+   "api": "http://c.小胡.icu/api.php/provide/vod/",
+   "searchable": 0,
+   "quickSearch": 0,
+   "filterable": 1
+  },
+  {
+   "key": "dx_keke",
+   "name": "🐻可可┃直连",
+   "type": 1,
+   "api": "https://kekezy1.com/api.php/provide/vod/?ac=list",
+   "searchable": 0,
+   "quickSearch": 0,
+   "filterable": 1
+  },
+  {
+   "key": "dx_feifan1",
+   "name": "🐻非凡1┃直连",
+   "type": 1,
+   "api": "http://ffzy1.tv/api.php/provide/vod/",
+   "searchable": 0,
+   "quickSearch": 0,
+   "filterable": 1
+  },
+  {
+   "key": "dx_feifan2",
+   "name": "🐻非凡2┃直连",
+   "type": 1,
+   "api": "http://ffzy.tv/api.php/provide/vod/",
+   "searchable": 0,
+   "quickSearch": 0,
+   "filterable": 1
+  },
+  {
+   "key": "dx_dytt",
+   "name": "🐻电影天堂┃直连",
+   "type": 1,
+   "api": "https://api.dyttcj.com/api.php/provide/vod",
+   "searchable": 0,
+   "quickSearch": 0,
+   "filterable": 1
+  },
+  {
+   "key": "dx_jianan",
+   "name": "🐻建安┃直连",
+   "type": 1,
+   "api": "http://154.219.117.232:9981/jacloudapi.php/provide/vod",
+   "searchable": 0,
+   "quickSearch": 0,
+   "filterable": 1
   }
  ],
  "parses": [

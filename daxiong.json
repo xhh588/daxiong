@@ -13,7 +13,7 @@
    "filterable": 1,
    "ext": {
     "home": {
-     "douban": "https://tc-new.z.wiki/autoupload/k2fxc/20260918/r68R/douban.json"
+     "douban": "https://cdn.jsdelivr.net/gh/xhh588/daxiong@main/douban-home.json"
     }
    }
   },

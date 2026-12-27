@@ -840,6 +840,45 @@
    "searchable": 0,
    "quickSearch": 0,
    "filterable": 1
+  },
+  {
+   "key": "AppV7Xsz",
+   "name": "🐻衔石┃秒播💥",
+   "type": 3,
+   "api": "csp_WexAppV7Guard",
+   "searchable": 0,
+   "quickSearch": 0,
+   "changeable": 1,
+   "ext": {
+    "config": "AppV7Xsz",
+    "proxyImg": false
+   }
+  },
+  {
+   "key": "AppV7Xnm",
+   "name": "🐻衔梦┃秒播💥",
+   "type": 3,
+   "api": "csp_WexAppV7Guard",
+   "searchable": 0,
+   "quickSearch": 0,
+   "changeable": 1,
+   "ext": {
+    "config": "AppV7Xnm",
+    "proxyImg": false
+   }
+  },
+  {
+   "key": "AppV7Xy",
+   "name": "🐻星野┃秒播💥",
+   "type": 3,
+   "api": "csp_WexAppV7Guard",
+   "searchable": 0,
+   "quickSearch": 0,
+   "changeable": 1,
+   "ext": {
+    "config": "AppV7Xy",
+    "proxyImg": false
+   }
   }
  ],
  "parses": [

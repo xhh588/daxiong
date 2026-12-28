@@ -76,8 +76,8 @@
    "name": "🐻魔漫┃动漫直连",
    "type": 1,
    "api": "https://caiji.moduapi.cc/api.php/provide/vod/from/modum3u8/",
-   "searchable": 1,
-   "quickSearch": 1,
+   "searchable": 0,
+   "quickSearch": 0,
    "filterable": 1
   },
   {
@@ -819,8 +819,8 @@
    "name": "🐻非凡2┃直连",
    "type": 1,
    "api": "http://ffzy.tv/api.php/provide/vod/",
-   "searchable": 0,
-   "quickSearch": 0,
+   "searchable": 1,
+   "quickSearch": 1,
    "filterable": 1
   },
   {

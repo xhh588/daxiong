@@ -19,18 +19,18 @@
   },
   {
    "key": "status_info",
-   "name": "📢 线路状态：共75条 | 正常31 | 维护0",
+   "name": "📢 线路状态：共75条 | 正常28 | 维护0",
    "type": 3,
    "api": "csp_StatusInfo",
    "searchable": 0,
    "quickSearch": 0,
-   "ext": "待确认：🐻可可┃直连、🐻小胡┃直连；更新：2026-12-29T08:42:41+08:00"
+   "ext": "待确认：🐻可可┃直连、🐻小胡┃直连；更新：2026-12-29T08:45:40+08:00"
   },
   {
-   "key": "dx_dytt",
-   "name": "🐻电影天堂┃直连",
+   "key": "dx_feifan2",
+   "name": "🐻非凡2┃直连",
    "type": 1,
-   "api": "https://api.dyttcj.com/api.php/provide/vod",
+   "api": "http://ffzy.tv/api.php/provide/vod/",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1
@@ -45,46 +45,10 @@
    "filterable": 1
   },
   {
-   "key": "dx_feifan2",
-   "name": "🐻非凡2┃直连",
+   "key": "dx_dytt",
+   "name": "🐻电影天堂┃直连",
    "type": 1,
-   "api": "http://ffzy.tv/api.php/provide/vod/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
-  {
-   "key": "dx_huya",
-   "name": "🐻虎牙┃4K直连",
-   "type": 1,
-   "api": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
-  {
-   "key": "dx_wujin",
-   "name": "🐻无尽┃4K直连",
-   "type": 1,
-   "api": "https://api.wujinapi.me/api.php/provide/vod/from/wjm3u8/",
-   "searchable": 0,
-   "quickSearch": 0,
-   "filterable": 1
-  },
-  {
-   "key": "dx_gs",
-   "name": "🐻光速┃4K直连",
-   "type": 1,
-   "api": "https://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
-  {
-   "key": "dx_jyzy",
-   "name": "🐻金鹰┃4K直连",
-   "type": 1,
-   "api": "https://jyzyapi.com/provide/vod/from/jinyingm3u8/",
+   "api": "https://api.dyttcj.com/api.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1
@@ -99,12 +63,12 @@
    "filterable": 1
   },
   {
-   "key": "dx_bdzy",
-   "name": "🐻百度┃4K直连",
+   "key": "dx_wujin",
+   "name": "🐻无尽┃4K直连",
    "type": 1,
-   "api": "https://api.apibdzy.com/api.php/provide/vod/from/dbm3u8/",
-   "searchable": 1,
-   "quickSearch": 1,
+   "api": "https://api.wujinapi.me/api.php/provide/vod/from/wjm3u8/",
+   "searchable": 0,
+   "quickSearch": 0,
    "filterable": 1
   },
   {
@@ -117,12 +81,12 @@
    "filterable": 1
   },
   {
-   "key": "dx_nnzy",
-   "name": "🐻牛牛┃4K直连",
+   "key": "dx_bdzy",
+   "name": "🐻百度┃4K直连",
    "type": 1,
-   "api": "https://api.niuniuzy.me/api.php/provide/vod/from/nnm3u8/",
-   "searchable": 0,
-   "quickSearch": 0,
+   "api": "https://api.apibdzy.com/api.php/provide/vod/from/dbm3u8/",
+   "searchable": 1,
+   "quickSearch": 1,
    "filterable": 1
   },
   {
@@ -130,15 +94,6 @@
    "name": "🐻闪电-采集┃4K直连",
    "type": 1,
    "api": "http://sdzyapi.com/api.php/provide/vod/from/sdm3u8/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
-  {
-   "key": "dx_ffzy",
-   "name": "🐻非凡┃4K直连",
-   "type": 1,
-   "api": "https://api.ffzyapi.com/api.php/provide/vod/from/ffm3u8/",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1
@@ -162,91 +117,19 @@
    "filterable": 1
   },
   {
-   "key": "dx_tyyszy_com",
-   "name": "🐻天涯┃直连",
+   "key": "dx_gs",
+   "name": "🐻光速┃4K直连",
    "type": 1,
-   "api": "http://tyyszy.com/api.php/provide/vod/",
-   "searchable": 0,
-   "quickSearch": 0,
-   "filterable": 1
-  },
-  {
-   "key": "dx_taopian",
-   "name": "🐻淘片┃直连",
-   "type": 1,
-   "api": "https://taopianapi.com/cjapi/mc10/vod/json.html",
-   "searchable": 0,
-   "quickSearch": 0,
-   "filterable": 1
-  },
-  {
-   "key": "dx_dazhong",
-   "name": "🐻大众┃直连",
-   "type": 1,
-   "api": "https://cdn.dzzyapi.com/api.php/provide/vod/",
-   "searchable": 0,
-   "quickSearch": 0,
-   "filterable": 1
-  },
-  {
-   "key": "dx_api_zuidapi_com",
-   "name": "🐻最大┃直连",
-   "type": 1,
-   "api": "https://api.zuidapi.com/api.php/provide/vod/from/zuidam3u8/",
-   "searchable": 0,
-   "quickSearch": 0,
-   "filterable": 1
-  },
-  {
-   "key": "dx_api_okzyw_net",
-   "name": "🐻OK┃直连",
-   "type": 1,
-   "api": "https://api.okzyw.net/api.php/provide/vod/",
-   "searchable": 0,
-   "quickSearch": 0,
-   "filterable": 1
-  },
-  {
-   "key": "dx_iqiyizyapi_com",
-   "name": "🐻爱奇艺┃直连",
-   "type": 1,
-   "api": "https://iqiyizyapi.com/api.php/provide/vod/",
-   "searchable": 0,
-   "quickSearch": 0,
-   "filterable": 1
-  },
-  {
-   "key": "dx_api_yyzy_tv_vip",
-   "name": "🐻优质┃直连",
-   "type": 1,
-   "api": "https://api.yyzy-tv.vip/inc/api_mac10_all.php",
-   "searchable": 0,
-   "quickSearch": 0,
-   "filterable": 1
-  },
-  {
-   "key": "dx_moduanime",
-   "name": "🐻魔漫┃动漫直连",
-   "type": 1,
-   "api": "https://caiji.moduapi.cc/api.php/provide/vod/from/modum3u8/",
-   "searchable": 0,
-   "quickSearch": 0,
-   "filterable": 1
-  },
-  {
-   "key": "dx_api_juliang_live",
-   "name": "🐻巨量┃直连",
-   "type": 1,
-   "api": "https://api.juliang.live/api/provide/vod/",
+   "api": "https://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8/",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1
   },
   {
-   "key": "dx_cj_ffzyapi_com",
-   "name": "🐻非凡┃直连",
+   "key": "dx_nnzy",
+   "name": "🐻牛牛┃4K直连",
    "type": 1,
-   "api": "http://cj.ffzyapi.com/api.php/provide/vod/",
+   "api": "https://api.niuniuzy.me/api.php/provide/vod/from/nnm3u8/",
    "searchable": 0,
    "quickSearch": 0,
    "filterable": 1
@@ -261,6 +144,78 @@
    "filterable": 1
   },
   {
+   "key": "dx_cj_ffzyapi_com",
+   "name": "🐻非凡┃直连",
+   "type": 1,
+   "api": "http://cj.ffzyapi.com/api.php/provide/vod/",
+   "searchable": 0,
+   "quickSearch": 0,
+   "filterable": 1
+  },
+  {
+   "key": "dx_taopian",
+   "name": "🐻淘片┃直连",
+   "type": 1,
+   "api": "https://taopianapi.com/cjapi/mc10/vod/json.html",
+   "searchable": 0,
+   "quickSearch": 0,
+   "filterable": 1
+  },
+  {
+   "key": "dx_api_okzyw_net",
+   "name": "🐻OK┃直连",
+   "type": 1,
+   "api": "https://api.okzyw.net/api.php/provide/vod/",
+   "searchable": 0,
+   "quickSearch": 0,
+   "filterable": 1
+  },
+  {
+   "key": "dx_dazhong",
+   "name": "🐻大众┃直连",
+   "type": 1,
+   "api": "https://cdn.dzzyapi.com/api.php/provide/vod/",
+   "searchable": 0,
+   "quickSearch": 0,
+   "filterable": 1
+  },
+  {
+   "key": "dx_moduanime",
+   "name": "🐻魔漫┃动漫直连",
+   "type": 1,
+   "api": "https://caiji.moduapi.cc/api.php/provide/vod/from/modum3u8/",
+   "searchable": 0,
+   "quickSearch": 0,
+   "filterable": 1
+  },
+  {
+   "key": "dx_api_zuidapi_com",
+   "name": "🐻最大┃直连",
+   "type": 1,
+   "api": "https://api.zuidapi.com/api.php/provide/vod/from/zuidam3u8/",
+   "searchable": 0,
+   "quickSearch": 0,
+   "filterable": 1
+  },
+  {
+   "key": "dx_tyyszy_com",
+   "name": "🐻天涯┃直连",
+   "type": 1,
+   "api": "http://tyyszy.com/api.php/provide/vod/",
+   "searchable": 0,
+   "quickSearch": 0,
+   "filterable": 1
+  },
+  {
+   "key": "dx_api_yyzy_tv_vip",
+   "name": "🐻优质┃直连",
+   "type": 1,
+   "api": "https://api.yyzy-tv.vip/inc/api_mac10_all.php",
+   "searchable": 0,
+   "quickSearch": 0,
+   "filterable": 1
+  },
+  {
    "key": "dx_tianya",
    "name": "🐻天涯┃动漫直连",
    "type": 1,
@@ -270,39 +225,48 @@
    "filterable": 1
   },
   {
-   "key": "dx_ikun",
-   "name": "🐻IKUN┃4K直连",
+   "key": "dx_api_juliang_live",
+   "name": "🐻巨量┃直连",
    "type": 1,
-   "api": "https://ikunzyapi.com/api.php/provide/vod/from/ikm3u8/",
+   "api": "https://api.juliang.live/api/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "dx_iqiyizyapi_com",
+   "name": "🐻爱奇艺┃直连",
+   "type": 1,
+   "api": "https://iqiyizyapi.com/api.php/provide/vod/",
    "searchable": 0,
    "quickSearch": 0,
    "filterable": 1
   },
   {
-   "key": "dx_caiji_dyttzyapi_com",
-   "name": "🐻天堂┃直连",
+   "key": "dx_ffzy",
+   "name": "🐻非凡┃4K直连",
    "type": 1,
-   "api": "https://caiji.dyttzyapi.com/api.php/provide/vod/",
-   "searchable": 0,
-   "quickSearch": 0,
+   "api": "https://api.ffzyapi.com/api.php/provide/vod/from/ffm3u8/",
+   "searchable": 1,
+   "quickSearch": 1,
    "filterable": 1
   },
   {
-   "key": "dx_lzizy1_com",
-   "name": "🐻量子┃直连",
+   "key": "dx_jyzy",
+   "name": "🐻金鹰┃4K直连",
    "type": 1,
-   "api": "https://lzizy1.com/api.php/provide/vod/",
-   "searchable": 0,
-   "quickSearch": 0,
+   "api": "https://jyzyapi.com/provide/vod/from/jinyingm3u8/",
+   "searchable": 1,
+   "quickSearch": 1,
    "filterable": 1
   },
   {
-   "key": "dx_1080",
-   "name": "🐻1080┃直连",
+   "key": "dx_huya",
+   "name": "🐻虎牙┃4K直连",
    "type": 1,
-   "api": "https://api.1080zyku.com/inc/api_mac10.php",
-   "searchable": 0,
-   "quickSearch": 0,
+   "api": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8/",
+   "searchable": 1,
+   "quickSearch": 1,
    "filterable": 1
   },
   {
@@ -734,6 +698,42 @@
    }
   },
   {
+   "key": "dx_ikun",
+   "name": "🐻IKUN┃4K直连",
+   "type": 1,
+   "api": "https://ikunzyapi.com/api.php/provide/vod/from/ikm3u8/",
+   "searchable": 0,
+   "quickSearch": 0,
+   "filterable": 1
+  },
+  {
+   "key": "dx_caiji_dyttzyapi_com",
+   "name": "🐻天堂┃直连",
+   "type": 1,
+   "api": "https://caiji.dyttzyapi.com/api.php/provide/vod/",
+   "searchable": 0,
+   "quickSearch": 0,
+   "filterable": 1
+  },
+  {
+   "key": "dx_lzizy1_com",
+   "name": "🐻量子┃直连",
+   "type": 1,
+   "api": "https://lzizy1.com/api.php/provide/vod/",
+   "searchable": 0,
+   "quickSearch": 0,
+   "filterable": 1
+  },
+  {
+   "key": "dx_1080",
+   "name": "🐻1080┃直连",
+   "type": 1,
+   "api": "https://api.1080zyku.com/inc/api_mac10.php",
+   "searchable": 0,
+   "quickSearch": 0,
+   "filterable": 1
+  },
+  {
    "key": "dx_keke",
    "name": "🐻可可┃直连",
    "type": 1,
@@ -960,14 +960,14 @@
  "status": {
   "maintenance": false,
   "message": "待确认：🐻可可┃直连、🐻小胡┃直连",
-  "updated_at": "2026-12-29T08:42:41+08:00",
+  "updated_at": "2026-12-29T08:45:40+08:00",
   "counts": {
    "sites": 75,
    "lives": 8,
    "parses": 4,
-   "ok": 31,
+   "ok": 28,
    "maintenance": 0,
-   "unknown": 44
+   "unknown": 47
   },
   "client_hints": {
    "slow_source": "collapsed_expandable",
@@ -983,190 +983,190 @@
     "quality_weight": 0,
     "fail_streak": 0
    },
-   "dx_feifan2": {
+   "dx_dytt": {
     "health": "ok",
-    "latency_ms": 2174,
+    "latency_ms": 2153,
     "quality_weight": 0,
     "fail_streak": 0
    },
    "dx_jianan": {
     "health": "ok",
-    "latency_ms": 2167,
+    "latency_ms": 1791,
     "quality_weight": 0,
     "fail_streak": 0
    },
-   "dx_dytt": {
+   "dx_feifan2": {
     "health": "ok",
-    "latency_ms": 2160,
+    "latency_ms": 1201,
     "quality_weight": 0,
     "fail_streak": 0
    },
-   "dx_uku": {
-    "health": "ok",
-    "latency_ms": 1948,
-    "quality_weight": 50,
-    "fail_streak": 0
-   },
-   "dx_gs": {
-    "health": "ok",
-    "latency_ms": 1818,
-    "quality_weight": 50,
-    "fail_streak": 0
-   },
-   "dx_hongniu": {
-    "health": "ok",
-    "latency_ms": 2153,
-    "quality_weight": 50,
-    "fail_streak": 0
-   },
-   "dx_jyzy": {
-    "health": "ok",
-    "latency_ms": 1919,
-    "quality_weight": 50,
-    "fail_streak": 0
-   },
-   "dx_mdzy": {
-    "health": "ok",
-    "latency_ms": 2577,
-    "quality_weight": 50,
-    "fail_streak": 0
-   },
-   "dx_shandian": {
-    "health": "ok",
-    "latency_ms": 2189,
-    "quality_weight": 50,
-    "fail_streak": 0
-   },
-   "dx_ffzy": {
-    "health": "ok",
-    "latency_ms": 2351,
-    "quality_weight": 50,
-    "fail_streak": 0
-   },
-   "dx_yaya": {
-    "health": "ok",
-    "latency_ms": 2574,
-    "quality_weight": 50,
-    "fail_streak": 0
-   },
-   "dx_bdzy": {
-    "health": "ok",
-    "latency_ms": 2143,
-    "quality_weight": 50,
-    "fail_streak": 1
-   },
-   "dx_nnzy": {
-    "health": "ok",
-    "latency_ms": 2183,
+   "dx_huya": {
+    "health": "unknown",
+    "latency_ms": 2325,
     "quality_weight": 50,
     "fail_streak": 0
    },
    "dx_wujin": {
     "health": "ok",
-    "latency_ms": 1805,
+    "latency_ms": 1786,
     "quality_weight": 50,
     "fail_streak": 0
    },
-   "dx_cj_ffzyapi_com": {
+   "dx_gs": {
     "health": "ok",
-    "latency_ms": 1765,
-    "quality_weight": 0,
+    "latency_ms": 2260,
+    "quality_weight": 50,
     "fail_streak": 0
    },
-   "dx_tyyszyapi_com": {
+   "dx_jyzy": {
+    "health": "unknown",
+    "latency_ms": 1607,
+    "quality_weight": 50,
+    "fail_streak": 0
+   },
+   "dx_uku": {
     "health": "ok",
-    "latency_ms": 1910,
-    "quality_weight": 0,
+    "latency_ms": 1776,
+    "quality_weight": 50,
+    "fail_streak": 0
+   },
+   "dx_bdzy": {
+    "health": "ok",
+    "latency_ms": 1963,
+    "quality_weight": 50,
+    "fail_streak": 1
+   },
+   "dx_hongniu": {
+    "health": "ok",
+    "latency_ms": 1952,
+    "quality_weight": 50,
+    "fail_streak": 0
+   },
+   "dx_nnzy": {
+    "health": "ok",
+    "latency_ms": 2280,
+    "quality_weight": 50,
+    "fail_streak": 0
+   },
+   "dx_shandian": {
+    "health": "ok",
+    "latency_ms": 2096,
+    "quality_weight": 50,
+    "fail_streak": 0
+   },
+   "dx_ffzy": {
+    "health": "unknown",
+    "latency_ms": 1567,
+    "quality_weight": 50,
+    "fail_streak": 0
+   },
+   "dx_yaya": {
+    "health": "ok",
+    "latency_ms": 2096,
+    "quality_weight": 50,
+    "fail_streak": 0
+   },
+   "dx_mdzy": {
+    "health": "ok",
+    "latency_ms": 2203,
+    "quality_weight": 50,
     "fail_streak": 0
    },
    "dx_tyyszy_com": {
     "health": "ok",
-    "latency_ms": 575,
-    "quality_weight": 0,
-    "fail_streak": 0
-   },
-   "dx_api_okzyw_net": {
-    "health": "ok",
-    "latency_ms": 1376,
-    "quality_weight": 0,
-    "fail_streak": 0
-   },
-   "dx_api_zuidapi_com": {
-    "health": "ok",
-    "latency_ms": 1270,
-    "quality_weight": 0,
-    "fail_streak": 0
-   },
-   "dx_api_yyzy_tv_vip": {
-    "health": "ok",
-    "latency_ms": 1447,
-    "quality_weight": 0,
-    "fail_streak": 0
-   },
-   "dx_moduanime": {
-    "health": "ok",
-    "latency_ms": 1468,
-    "quality_weight": 0,
-    "fail_streak": 0
-   },
-   "dx_dazhong": {
-    "health": "ok",
-    "latency_ms": 1183,
-    "quality_weight": 0,
-    "fail_streak": 0
-   },
-   "dx_tianya": {
-    "health": "ok",
-    "latency_ms": 2256,
-    "quality_weight": 0,
-    "fail_streak": 0
-   },
-   "dx_api_juliang_live": {
-    "health": "ok",
-    "latency_ms": 1700,
+    "latency_ms": 1624,
     "quality_weight": 0,
     "fail_streak": 0
    },
    "dx_taopian": {
     "health": "ok",
-    "latency_ms": 1138,
+    "latency_ms": 1127,
+    "quality_weight": 0,
+    "fail_streak": 0
+   },
+   "dx_dazhong": {
+    "health": "ok",
+    "latency_ms": 1280,
+    "quality_weight": 0,
+    "fail_streak": 0
+   },
+   "dx_api_zuidapi_com": {
+    "health": "ok",
+    "latency_ms": 1595,
+    "quality_weight": 0,
+    "fail_streak": 0
+   },
+   "dx_api_okzyw_net": {
+    "health": "ok",
+    "latency_ms": 1248,
     "quality_weight": 0,
     "fail_streak": 0
    },
    "dx_iqiyizyapi_com": {
     "health": "ok",
-    "latency_ms": 1446,
+    "latency_ms": 2361,
+    "quality_weight": 0,
+    "fail_streak": 0
+   },
+   "dx_api_yyzy_tv_vip": {
+    "health": "ok",
+    "latency_ms": 1650,
+    "quality_weight": 0,
+    "fail_streak": 0
+   },
+   "dx_moduanime": {
+    "health": "ok",
+    "latency_ms": 1409,
+    "quality_weight": 0,
+    "fail_streak": 0
+   },
+   "dx_api_juliang_live": {
+    "health": "ok",
+    "latency_ms": 2309,
+    "quality_weight": 0,
+    "fail_streak": 0
+   },
+   "dx_cj_ffzyapi_com": {
+    "health": "ok",
+    "latency_ms": 721,
+    "quality_weight": 0,
+    "fail_streak": 0
+   },
+   "dx_tyyszyapi_com": {
+    "health": "ok",
+    "latency_ms": 647,
+    "quality_weight": 0,
+    "fail_streak": 0
+   },
+   "dx_tianya": {
+    "health": "ok",
+    "latency_ms": 2114,
     "quality_weight": 0,
     "fail_streak": 0
    },
    "dx_ikun": {
     "health": "ok",
-    "latency_ms": 1121,
+    "latency_ms": 887,
     "quality_weight": 50,
     "fail_streak": 0
    },
    "dx_caiji_dyttzyapi_com": {
     "health": "ok",
-    "latency_ms": 1274,
+    "latency_ms": 974,
     "quality_weight": 0,
     "fail_streak": 0
    },
    "dx_lzizy1_com": {
     "health": "ok",
-    "latency_ms": 1281,
+    "latency_ms": 1037,
     "quality_weight": 0,
     "fail_streak": 0
    },
    "dx_1080": {
     "health": "ok",
-    "latency_ms": 1509,
+    "latency_ms": 1144,
     "quality_weight": 0,
-    "fail_streak": 0
-   },
-   "dx_huya": {
-    "health": "ok",
-    "latency_ms": 716,
-    "quality_weight": 50,
     "fail_streak": 0
    },
    "WexHanXiaoQuan": {
@@ -1417,7 +1417,7 @@
    },
    "dx_keke": {
     "health": "unknown",
-    "latency_ms": 454,
+    "latency_ms": 462,
     "quality_weight": 0,
     "fail_streak": 3
    },

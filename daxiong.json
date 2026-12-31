@@ -1,5 +1,5 @@
 {
- "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+ "spider": "http://oss4liview.moji.com/thd_file/2026/12/31/6a22c7422ce04211a44f0d7e1dbc50b5.jpg;md5;a04d6d7aaf9256629c06116f457d8901",
  "sites": [
   {
    "key": "PianDanHome",
@@ -19,12 +19,12 @@
   },
   {
    "key": "status_info",
-   "name": "📢 线路状态：共75条 | 正常46 | 维护0",
+   "name": "📢 线路状态：共75条 | 正常49 | 维护0",
    "type": 3,
    "api": "csp_StatusInfo",
    "searchable": 0,
    "quickSearch": 0,
-   "ext": "待确认：🐻可可┃直连、🐻小胡┃直连；更新：2026-12-30T21:17:44+08:00"
+   "ext": "待确认：🐻可可┃直连、🐻小胡┃直连；更新：2026-12-31T07:34:33+08:00"
   },
   {
    "key": "dx_hongniu",
@@ -960,14 +960,14 @@
  "status": {
   "maintenance": false,
   "message": "待确认：🐻可可┃直连、🐻小胡┃直连",
-  "updated_at": "2026-12-30T21:17:44+08:00",
+  "updated_at": "2026-12-31T07:34:33+08:00",
   "counts": {
    "sites": 75,
    "lives": 8,
    "parses": 4,
-   "ok": 46,
+   "ok": 49,
    "maintenance": 0,
-   "unknown": 29
+   "unknown": 26
   },
   "client_hints": {
    "slow_source": "collapsed_expandable",
@@ -985,7 +985,7 @@
    },
    "dx_hongniu": {
     "health": "ok",
-    "latency_ms": 2247,
+    "latency_ms": 2388,
     "quality_weight": 50,
     "fail_streak": 0
    },
@@ -1085,39 +1085,33 @@
     "quality_weight": 0,
     "fail_streak": 0
    },
-   "dx_feifan2": {
-    "health": "unknown",
-    "latency_ms": 3177,
-    "quality_weight": 0,
-    "fail_streak": 1
-   },
    "dx_dytt": {
     "health": "ok",
-    "latency_ms": 2650,
+    "latency_ms": 2387,
     "quality_weight": 0,
     "fail_streak": 0
    },
-   "dx_gs": {
+   "dx_feifan2": {
     "health": "ok",
-    "latency_ms": 1968,
+    "latency_ms": 2046,
+    "quality_weight": 0,
+    "fail_streak": 0
+   },
+   "dx_wujin": {
+    "health": "ok",
+    "latency_ms": 2210,
     "quality_weight": 50,
     "fail_streak": 0
    },
    "dx_shandian": {
     "health": "ok",
-    "latency_ms": 2269,
+    "latency_ms": 2294,
     "quality_weight": 50,
     "fail_streak": 0
    },
    "dx_yaya": {
     "health": "ok",
-    "latency_ms": 2557,
-    "quality_weight": 50,
-    "fail_streak": 0
-   },
-   "dx_wujin": {
-    "health": "ok",
-    "latency_ms": 2237,
+    "latency_ms": 2691,
     "quality_weight": 50,
     "fail_streak": 0
    },
@@ -1127,75 +1121,69 @@
     "quality_weight": 0,
     "fail_streak": 0
    },
-   "dx_api_yyzy_tv_vip": {
-    "health": "ok",
-    "latency_ms": 2987,
-    "quality_weight": 0,
-    "fail_streak": 0
-   },
-   "dx_api_juliang_live": {
-    "health": "ok",
-    "latency_ms": 3534,
-    "quality_weight": 0,
-    "fail_streak": 0
-   },
-   "dx_tianya": {
-    "health": "ok",
-    "latency_ms": 3371,
-    "quality_weight": 0,
-    "fail_streak": 0
-   },
-   "dx_tyyszyapi_com": {
-    "health": "unknown",
-    "latency_ms": 1863,
-    "quality_weight": 0,
-    "fail_streak": 0
-   },
-   "dx_tyyszy_com": {
-    "health": "ok",
-    "latency_ms": 2014,
-    "quality_weight": 0,
-    "fail_streak": 0
-   },
-   "dx_dazhong": {
-    "health": "ok",
-    "latency_ms": 2011,
-    "quality_weight": 0,
-    "fail_streak": 0
-   },
-   "dx_jianan": {
-    "health": "ok",
-    "latency_ms": 2198,
-    "quality_weight": 0,
-    "fail_streak": 0
-   },
-   "dx_api_okzyw_net": {
-    "health": "ok",
-    "latency_ms": 2007,
-    "quality_weight": 0,
-    "fail_streak": 0
-   },
-   "dx_api_zuidapi_com": {
-    "health": "ok",
-    "latency_ms": 2515,
-    "quality_weight": 0,
-    "fail_streak": 0
-   },
    "dx_taopian": {
     "health": "ok",
-    "latency_ms": 1555,
+    "latency_ms": 2270,
     "quality_weight": 0,
     "fail_streak": 0
    },
    "dx_moduanime": {
     "health": "ok",
-    "latency_ms": 1730,
+    "latency_ms": 3004,
+    "quality_weight": 0,
+    "fail_streak": 0
+   },
+   "dx_api_okzyw_net": {
+    "health": "ok",
+    "latency_ms": 2359,
+    "quality_weight": 0,
+    "fail_streak": 0
+   },
+   "dx_tyyszy_com": {
+    "health": "ok",
+    "latency_ms": 1884,
+    "quality_weight": 0,
+    "fail_streak": 0
+   },
+   "dx_jianan": {
+    "health": "ok",
+    "latency_ms": 2838,
+    "quality_weight": 0,
+    "fail_streak": 0
+   },
+   "dx_api_zuidapi_com": {
+    "health": "ok",
+    "latency_ms": 2507,
+    "quality_weight": 0,
+    "fail_streak": 0
+   },
+   "dx_api_yyzy_tv_vip": {
+    "health": "ok",
+    "latency_ms": 2502,
     "quality_weight": 0,
     "fail_streak": 0
    },
    "dx_iqiyizyapi_com": {
     "health": "ok",
-    "latency_ms": 3262,
+    "latency_ms": 3443,
+    "quality_weight": 0,
+    "fail_streak": 0
+   },
+   "dx_tianya": {
+    "health": "ok",
+    "latency_ms": 3228,
+    "quality_weight": 0,
+    "fail_streak": 0
+   },
+   "dx_api_juliang_live": {
+    "health": "ok",
+    "latency_ms": 3336,
+    "quality_weight": 0,
+    "fail_streak": 0
+   },
+   "dx_tyyszyapi_com": {
+    "health": "ok",
+    "latency_ms": 550,
     "quality_weight": 0,
     "fail_streak": 0
    },
@@ -1343,89 +1331,101 @@
     "quality_weight": 0,
     "fail_streak": 0
    },
-   "dx_uku": {
+   "dx_bdzy": {
     "health": "ok",
-    "latency_ms": 1075,
-    "quality_weight": 50,
-    "fail_streak": 0
-   },
-   "dx_ikun": {
-    "health": "ok",
-    "latency_ms": 1401,
+    "latency_ms": 622,
     "quality_weight": 50,
     "fail_streak": 0
    },
    "dx_jyzy": {
     "health": "ok",
-    "latency_ms": 783,
+    "latency_ms": 726,
     "quality_weight": 50,
     "fail_streak": 0
    },
-   "dx_ffzy": {
+   "dx_uku": {
     "health": "ok",
-    "latency_ms": 1368,
-    "quality_weight": 50,
-    "fail_streak": 0
-   },
-   "dx_mdzy": {
-    "health": "ok",
-    "latency_ms": 1462,
+    "latency_ms": 936,
     "quality_weight": 50,
     "fail_streak": 0
    },
    "dx_nnzy": {
     "health": "ok",
-    "latency_ms": 1305,
+    "latency_ms": 1868,
     "quality_weight": 50,
+    "fail_streak": 0
+   },
+   "dx_ffzy": {
+    "health": "ok",
+    "latency_ms": 1825,
+    "quality_weight": 50,
+    "fail_streak": 0
+   },
+   "dx_ikun": {
+    "health": "ok",
+    "latency_ms": 1413,
+    "quality_weight": 50,
+    "fail_streak": 0
+   },
+   "dx_mdzy": {
+    "health": "ok",
+    "latency_ms": 1378,
+    "quality_weight": 50,
+    "fail_streak": 0
+   },
+   "dx_gs": {
+    "health": "ok",
+    "latency_ms": 901,
+    "quality_weight": 50,
+    "fail_streak": 0
+   },
+   "dx_lzizy1_com": {
+    "health": "ok",
+    "latency_ms": 1391,
+    "quality_weight": 0,
     "fail_streak": 0
    },
    "dx_cj_ffzyapi_com": {
     "health": "ok",
-    "latency_ms": 958,
-    "quality_weight": 0,
-    "fail_streak": 0
-   },
-   "dx_caiji_dyttzyapi_com": {
-    "health": "ok",
-    "latency_ms": 1339,
+    "latency_ms": 577,
     "quality_weight": 0,
     "fail_streak": 0
    },
    "dx_1080": {
     "health": "ok",
-    "latency_ms": 1131,
+    "latency_ms": 2149,
     "quality_weight": 0,
     "fail_streak": 0
    },
-   "dx_lzizy1_com": {
+   "dx_caiji_dyttzyapi_com": {
     "health": "ok",
-    "latency_ms": 826,
+    "latency_ms": 1041,
+    "quality_weight": 0,
+    "fail_streak": 0
+   },
+   "dx_dazhong": {
+    "health": "ok",
+    "latency_ms": 844,
     "quality_weight": 0,
     "fail_streak": 0
    },
    "dx_huya": {
-    "health": "unknown",
-    "latency_ms": 499,
-    "quality_weight": 50,
-    "fail_streak": 0
-   },
-   "dx_bdzy": {
     "health": "ok",
-    "latency_ms": 762,
+    "latency_ms": 1004,
     "quality_weight": 50,
     "fail_streak": 0
    },
    "dx_keke": {
     "health": "unknown",
-    "latency_ms": 850,
+    "latency_ms": 452,
     "quality_weight": 0,
-    "fail_streak": 4
+    "fail_streak": 5
    },
    "dx_xiaohu": {
     "health": "unknown",
     "latency_ms": 0,
     "quality_weight": 0,
-    "fail_streak": 4
+    "fail_streak": 5
    }
   }
  }

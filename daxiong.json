@@ -13,7 +13,7 @@
    "filterable": 1,
    "ext": {
     "home": {
-     "douban": "https://cdn.jsdelivr.net/gh/xhh588/daxiong@main/douban-home.json"
+     "douban": "https://gh-proxy.com/https://raw.githubusercontent.com/xhh588/daxiong/main/douban-home.json"
     }
    }
   },

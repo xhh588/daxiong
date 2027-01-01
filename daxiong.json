@@ -19,7 +19,7 @@
   },
   {
    "key": "status_info",
-   "name": "📢 线路状态：共75条 | 正常48 | 维护0",
+   "name": "📢 线路状态：共78条 | 正常48 | 维护0",
    "type": 3,
    "api": "csp_StatusInfo",
    "searchable": 0,
@@ -422,6 +422,33 @@
    "api": "csp_BiliYsGuard",
    "searchable": 1,
    "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "dx_maoyan",
+   "name": "🐻猫眼┃测试",
+   "type": 1,
+   "api": "https://api.maoyanapi.top/api.php/provide/vod/",
+   "searchable": 0,
+   "quickSearch": 0,
+   "filterable": 1
+  },
+  {
+   "key": "dx_kuaiche",
+   "name": "🐻快车┃测试",
+   "type": 1,
+   "api": "https://caiji.kczyapi.com/api.php/provide/vod/from/kcm3u8/",
+   "searchable": 0,
+   "quickSearch": 0,
+   "filterable": 1
+  },
+  {
+   "key": "dx_jinchan",
+   "name": "🐻金蝉┃测试",
+   "type": 1,
+   "api": "https://zy.jinchancaiji.com/api.php/provide/vod/",
+   "searchable": 0,
+   "quickSearch": 0,
    "filterable": 1
   },
   {
@@ -962,7 +989,7 @@
   "message": "待确认：🐻可可┃直连、🐻小胡┃直连",
   "updated_at": "2026-12-31T09:29:45+08:00",
   "counts": {
-   "sites": 75,
+   "sites": 78,
    "lives": 8,
    "parses": 4,
    "ok": 48,
